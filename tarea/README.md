@@ -14,3 +14,8 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ Pasos para instalación
+ 1- Iniciar un entorno git con git init
+ 2- ocupar git clone https://github.com/Marxilus/Tarea-react/
+ 3- usar cd Tarea-react
+ 4- usar npm install
